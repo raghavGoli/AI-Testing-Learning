@@ -1,0 +1,610 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 4671
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 16 Tf
+18.3999999999999986 TL
+0 g
+141.2377952755905426 813.5435433070865656 Td
+(Enterprise Test Plan: Sauce Demo \(Shopify\)) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 771.0238582677164914 Td
+(1. Test Plan Overview) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+28.3464566929133888 742.6774015748030706 Td
+(This document outlines a comprehensive test strategy for the Sauce Demo Shopify platform.) Tj
+T* (The goal is to ensure high quality, reliability, and security across all user journeys.) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 702.9923622047243725 Td
+(2. Test Strategy) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+28.3464566929133888 674.6459055118109518 Td
+(- Functional Testing: Core UI features and business logic.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+28.3464566929133888 654.8033858267716596 Td
+(- UI/UX Testing: Responsive layout and cross-browser consistency.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+28.3464566929133888 634.9608661417322537 Td
+(- End-to-End Testing: Complete flow from login to checkout.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+28.3464566929133888 615.1183464566928478 Td
+(- Automation: Selenium with Java and TestNG framework.) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 581.1025984251967884 Td
+(3. Complete Page Coverage) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+28.3464566929133888 552.7561417322833677 Td
+(- Home Page: Featured products and brand messaging.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+28.3464566929133888 532.9136220472440755 Td
+(- Catalog Page: All products list and filtering.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+28.3464566929133888 513.0711023622046696 Td
+(- Product Details: Variants, descriptions, and 'Add to Cart'.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+28.3464566929133888 493.2285826771653205 Td
+(- Cart Page: Management of selected items.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+28.3464566929133888 473.3860629921259147 Td
+(- Checkout Flow: Information, Shipping, and Payment entry.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+28.3464566929133888 453.5435433070865656 Td
+(- Account Management: Login, Registration, and Password Reset.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0 g
+28.3464566929133888 433.7010236220471597 Td
+(- Blog & Static Content: News posts and 'About Us' pages.) Tj
+ET
+BT
+/F1 13 Tf
+14.9499999999999993 TL
+0 g
+28.3464566929133888 385.5120472440944468 Td
+(Feature: Account Management) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 365.6695275590550409 Td
+(Scenario: Valid User Registration) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 345.8270078740156919 Td
+(  1. Navigate to /account/register) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 328.8191338582676053 Td
+(  2. Enter valid First Name, Last Name, Email, and Password) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 311.8112598425195756 Td
+(  3. Click 'Create') Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 294.8033858267715459 Td
+(  4. Verify redirection to account dashboard) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 277.7955118110235162 Td
+(Test Data: Unique email, Alpha-numeric password) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 260.7876377952754865 Td
+(Expected Result: Account created and dashboard visible.) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 243.7797637795274568 Td
+(________________________________________________) Tj
+ET
+BT
+/F1 13 Tf
+14.9499999999999993 TL
+0 g
+28.3464566929133888 201.2600787401573825 Td
+(Feature: Product Discovery) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 181.4175590551179766 Td
+(Scenario: Search Functionality Validation) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 161.5750393700786844 Td
+(  1. Enter 'Grey jacket' in the search bar) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 144.5671653543306547 Td
+(  2. Click 'Submit') Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 127.559291338582625 Td
+(  3. Verify 'Grey jacket' appears in results) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 110.5514173228345953 Td
+(Test Data: Search term: 'Grey jacket') Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 93.5435433070865656 Td
+(Expected Result: Product visible in search results.) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 76.5356692913385359 Td
+(________________________________________________) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 2342
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 13 Tf
+14.9499999999999993 TL
+0 g
+28.3464566929133888 785.1970866141732586 Td
+(Feature: Shopping Experience) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 765.3545669291338527 Td
+(Scenario: Variant Selection and Cart Addition) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 745.5120472440944468 Td
+(  1. Open 'Noir jacket' product page) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 728.5041732283464171 Td
+(  2. Select a valid size/color variant) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 711.4962992125983874 Td
+(  3. Click 'Add to Cart') Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 694.4884251968503577 Td
+(  4. Verify item count in cart update) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 677.480551181102328 Td
+(Test Data: Small/Black variant) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 660.4726771653542983 Td
+(Expected Result: Cart count incremented to 1.) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 643.4648031496062686 Td
+(________________________________________________) Tj
+ET
+BT
+/F1 13 Tf
+14.9499999999999993 TL
+0 g
+28.3464566929133888 600.9451181102361943 Td
+(Feature: Checkout Journey) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 581.1025984251967884 Td
+(Scenario: Guest Checkout Flow) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 561.2600787401574962 Td
+(  1. Navigate to Cart with one item) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 544.2522047244094665 Td
+(  2. Click 'Check Out') Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 527.2443307086614368 Td
+(  3. Fill in Shipping information) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 510.2364566929133503 Td
+(  4. Proceed to Payment selection) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 493.2285826771653205 Td
+(Test Data: Valid shipping address) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 476.2207086614172908 Td
+(Expected Result: Payment section reached without errors.) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0 g
+28.3464566929133888 459.2128346456692611 Td
+(________________________________________________) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R ]
+/Count 2
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+/F6 12 0 R
+/F7 13 0 R
+/F8 14 0 R
+/F9 15 0 R
+/F10 16 0 R
+/F11 17 0 R
+/F12 18 0 R
+/F13 19 0 R
+/F14 20 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+21 0 obj
+<<
+/Producer (jsPDF 4.2.0)
+/CreationDate (D:20260314222320+05'30')
+>>
+endobj
+22 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000007406 00000 n 
+0000009231 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000004875 00000 n 
+0000005012 00000 n 
+0000007469 00000 n 
+0000007594 00000 n 
+0000007724 00000 n 
+0000007857 00000 n 
+0000007995 00000 n 
+0000008119 00000 n 
+0000008248 00000 n 
+0000008380 00000 n 
+0000008516 00000 n 
+0000008644 00000 n 
+0000008771 00000 n 
+0000008900 00000 n 
+0000009033 00000 n 
+0000009135 00000 n 
+0000009481 00000 n 
+0000009567 00000 n 
+trailer
+<<
+/Size 23
+/Root 22 0 R
+/Info 21 0 R
+/ID [ <EC6FCB3637A20810912E199C08F7CD05> <EC6FCB3637A20810912E199C08F7CD05> ]
+>>
+startxref
+9671
+%%EOF
